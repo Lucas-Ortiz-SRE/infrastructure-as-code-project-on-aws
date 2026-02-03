@@ -35,3 +35,8 @@ variable "scan_on_push" {
   description = "Variavel para definir se haverá scan ou não no PUSH de imagem"
   type = bool
 }
+
+variable "account_ids_list" {
+  description = "Id das contas onde o ECS vai consumir do repositório ECR"
+  type        = list(string)
+}
